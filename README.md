@@ -14,10 +14,10 @@
 
 | Acción | Ordenador | Móvil |
 |---|---|---|
-| Subir el ritmo | mantener ↑ | botón grande |
-| Bajar el ritmo | soltar, o ↓ para frenar | soltar, o el botón de frenar |
-| Moverse, y cruzar el muro | ← → | botones de la izquierda |
-| Saltar | dos toques cortos en ↑, o espacio | botón de salto |
+| Subir el ritmo | mantener ↑ | mantener el dedo en la pantalla |
+| Bajar el ritmo | soltar, o ↓ para frenar | soltar, o arrastrar hacia abajo para frenar |
+| Moverse, y cruzar el muro | ← → | inclinar el dedo a un lado y dejarlo ahí |
+| Saltar | dos toques cortos en ↑, o espacio | golpe hacia arriba, o tocar con otro dedo |
 
 Lo que decide la carrera es **administrar el esfuerzo**, como al correr de verdad:
 
@@ -53,6 +53,7 @@ La mejor marca del robot es de **3:11 min/km**, en 200 carreras casi perfectas (
 - **El ordenador se bloqueó tres veces.** El registro de uno de los bloqueos señalaba a la tarjeta gráfica integrada. Ahora el juego dibuja con el procesador.
 - **Un recorte equivocado borró unas 300 líneas.** Se recuperaron de una copia. Desde entonces hay copia antes de cada cambio.
 - **«Mantener el ritmo» no se entendía.** Se probó con iconos, barras y avisos. Se arregló al quitarlo y poner las zonas de esfuerzo.
+- **Los botones del móvil tapaban la carretera.** Se quitaron y ahora se juega con el dedo. El primer intento obligaba a arrastrar todo el rato y costaba moverse; el segundo funciona como un joystick invisible.
 - **El pez no aparecía nunca** si ibas por la carretera. El robot lo confirmó: 0 de 60 carreras. Después del arreglo, 60 de 60.
 - **El reloj ocupaba media pantalla.** Ahora es pequeño y redondo.
 - **El primer récord salió a la primera:** 3:17. Era demasiado fácil, y hubo que rehacer los ritmos.
