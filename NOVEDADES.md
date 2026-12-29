@@ -2,6 +2,9 @@
 
 Lo que cambia en cada versión, contado en palabras normales. La tuya sale en la pantalla de información del juego, en el botón ⓘ.
 
+## 1.4.3 · 29 de diciembre de 2026
+- Mientras se carga el ranking, en el inicio y al acabar la carrera, se ve su hueco en gris en vez de aparecer de golpe.
+
 ## 1.4.2 · 29 de diciembre de 2026
 - La ola se nota por detrás: una franja de agua y espuma va y viene por abajo, muy suave si está lejos y mayor según se acerca.
 
