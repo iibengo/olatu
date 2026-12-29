@@ -2,7 +2,7 @@
 
 Lo que cambia en cada versión, contado en palabras normales. La tuya sale en la pantalla de información del juego, en el botón ⓘ.
 
-## 1.4.0 (próxima)
+## 1.4.0 · 29 de diciembre de 2026
 - Shirimiri: en algunas carreras te cae un rato de lluvia fina. Luego el chaparrón se aleja hacia el fondo y sale el arcoíris. Es solo ambiente, no cambia la dificultad.
 - Puedes poner en la espalda del corredor uno o dos números, letras o emojis. Se elige en Personaje.
 - El final de la barra de recorrido ya no parece un círculo cortado: ahora se ve la boca del túnel.
