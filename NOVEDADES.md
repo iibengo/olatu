@@ -2,6 +2,14 @@
 
 Lo que cambia en cada versión, contado en palabras normales. La tuya sale en la pantalla de información del juego, en el botón ⓘ.
 
+## 1.4.2 · 29 de diciembre de 2026
+- La ola se nota por detrás: una franja de agua y espuma va y viene por abajo, muy suave si está lejos y mayor según se acerca.
+
+## 1.4.1 · 29 de diciembre de 2026
+- Enlace para mandar ideas o avisar de fallos, en el botón ⓘ.
+- Esa pantalla es más corta: enseña los controles del aparato que usas, y lo que guarda el ranking se abre con un toque.
+- El emoji de la espalda es más pequeño y ya no se sale de la camiseta.
+
 ## 1.4.0 · 29 de diciembre de 2026
 - Shirimiri: en algunas carreras te cae un rato de lluvia fina. Luego el chaparrón se aleja hacia el fondo y sale el arcoíris. Es solo ambiente, no cambia la dificultad.
 - Puedes poner en la espalda del corredor uno o dos números, letras o emojis. Se elige en Personaje.
