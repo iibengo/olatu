@@ -8,7 +8,7 @@
 |---|---|---|---|
 | ![Salida](capturas/salida.jpg) | ![Gel](capturas/gel.jpg) | ![Salto](capturas/salto.jpg) | ![Túnel](capturas/tunel.jpg) |
 
-> Aquí está el informe de cómo se hizo. El código y los modelos 3D no están publicados.
+> Aquí está el informe de cómo se hizo, la [lista de novedades](NOVEDADES.md) y un [modelo 3D para descargar](#un-trozo-de-carretera-para-ti). El código del juego no está publicado.
 
 ## Cómo se juega
 
@@ -62,6 +62,21 @@ La mejor marca del robot es de **3:11 min/km**, en 200 carreras casi perfectas (
 
 El juego funciona en el móvil de cada jugador, así que nadie puede garantizar al 100 % que un tiempo sea real. Lo que sí hace la web es comprobar que cada carrera sea posible antes de guardarla, y rechazar lo que no cuadra. Se guarda el nombre que escribas, el tiempo, los kudos, los golpes y la fecha.
 
-## Autoría
+## Un trozo de carretera para ti
 
-© 2026 Ion, CafeAndCode. Todos los derechos reservados: puedes jugar y compartir el enlace, pero no copiar ni reutilizar el juego, los dibujos o la música.
+![Carretera de la costa en 3D](modelos/carretera.jpg)
+
+Antes del juego hubo un corto hecho con IA, con la misma carretera y la misma ola. Este es un tramo de aquella carretera en 3D: unos 70 metros con su curva, el muro, la acera, las barandillas y los pilares.
+
+**[Descargar carretera.glb](modelos/carretera.glb)** (164 KB). Se abre en Blender y en casi cualquier programa 3D. Viene en seis piezas con nombre, para cambiar los colores o quitar lo que no quieras.
+
+El resto de modelos no los publico de momento, porque llevan mucho trabajo detrás. Si te interesa alguno, escríbeme a contacto@cafeandcode.com, cuéntame para qué lo quieres y lo hablamos.
+
+## Qué puedes usar
+
+- **Los textos, las capturas y el modelo de muestra:** úsalos y cámbialos sin ganar dinero con ellos, diciendo de dónde han salido (CC BY-NC 4.0).
+- **El juego, su código, sus dibujos y su música:** juega y comparte el enlace, pero no los copies.
+
+Los detalles, en [LICENCIA.md](LICENCIA.md).
+
+© 2026 Ion, CafeAndCode.
